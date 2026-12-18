@@ -1,0 +1,18 @@
+FrickFractal
+Copyright 2026 Mark Bosky
+
+FrickFractal's original software, shaders, presets, documentation and original
+tutorial materials are licensed under the Apache License, Version 2.0. See
+LICENSE. Third-party components retain their own licenses. This license does
+not cover recordings, projects or other media supplied by users.
+
+The browser build includes React, React DOM, Scheduler and Zod under the MIT
+License and Mediabunny under the Mozilla Public License, Version 2.0. See
+THIRD_PARTY_NOTICES.txt in the web build for the applicable license texts.
+The original, unmodified Mediabunny 1.66.7 source is available in package/src
+in https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.7.tgz
+
+The browser orbit module was compiled with Zig. See docs/zig-LICENSE.txt in
+the source distribution. Optional stem separation tools and model weights
+are obtained separately. The tutorial uses original Pulse music and speech
+generated with Kokoro-82M (af_heart). No speech model is bundled.
