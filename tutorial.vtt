@@ -1,121 +1,329 @@
 WEBVTT
 
-00:00:00.200 --> 00:00:06.017
-We'll build a twelve-second movie in FrickFractal.
-One song runs through three different scenes.
+00:00:00.520 --> 00:00:03.400
+Watch the picture change twice.
 
-00:00:06.367 --> 00:00:12.650
-In a narrow window, click Inspector. In a wider
-window, the same controls sit on the right.
+00:00:03.450 --> 00:00:07.270
+Listen to the beat underneath.
+It keeps going.
 
-00:00:13.000 --> 00:00:18.150
-Open Renderer. This is the fractal
-type. Flame is the starting point here.
+00:00:07.320 --> 00:00:12.730
+[Electronic beat continues
+through the cut and fade.]
 
-00:00:18.500 --> 00:00:25.317
-Choose Mandelbrot. See the new shape? The palette
-below changes its colors. I'll keep Amber Ice.
+00:00:14.250 --> 00:00:18.050
+Let's make that twelve-second edit
+in FrickFractal.
 
-00:00:25.667 --> 00:00:32.950
-Close the inspector. If you'd prefer a ready-made look,
-Presets opens a gallery. We'll keep our Mandelbrot.
+00:00:18.100 --> 00:00:22.150
+In Help, download the practice files
+and unzip them.
 
-00:00:33.300 --> 00:00:39.717
-Click Import audio and choose a WAV or MP3. You
-can follow along with the included Pulse file.
+00:00:22.200 --> 00:00:24.820
+Save your current project with audio.
 
-00:00:40.067 --> 00:00:47.050
-Scroll below the preview. The waveform shows your song
-from left to right. The white line marks the current time.
+00:00:24.870 --> 00:00:30.200
+Follow along in a fresh project,
+or open a private window for practice.
 
-00:00:47.400 --> 00:00:54.483
-Click Compose. It maps musical changes to visual
-movement. It leaves the timing of scene changes up to you.
+00:00:30.250 --> 00:00:33.490
+Choose Auto Magic above the picture,
 
-00:00:54.833 --> 00:01:02.217
-Motion mix controls the strength of that movement. Leave
-it at one hundred percent. We can skip stem separation.
+00:00:33.540 --> 00:00:37.240
+and open the Pulse WAV file.
 
-00:01:02.567 --> 00:01:08.117
-Click about a third of the way across Pulse.
-Watch the playhead time below the waveform.
+00:00:37.290 --> 00:00:40.430
+You can use a mono or stereo recording.
 
-00:01:08.467 --> 00:01:14.983
-Click Nearest beat. Here the playhead moves to four
-seconds. You can skip this button for free timing.
+00:00:40.480 --> 00:00:43.050
+Pick a WAV or MP3 file,
 
-00:01:15.333 --> 00:01:21.017
-Under Next scene, choose Glass Orchard. This
-picks the look that will start at the playhead.
+00:00:43.100 --> 00:00:45.140
+up to twelve minutes long.
 
-00:01:21.367 --> 00:01:27.450
-Press Cut here. The picture switches instantly
-at four seconds. The music runs straight through.
+00:00:45.190 --> 00:00:49.700
+Auto Magic picks the fractals,
+colors, motion, cuts and fades.
 
-00:01:27.800 --> 00:01:33.517
-A cue marks a scene change. The buttons dim at
-this spot because there's already a cue here.
+00:00:49.750 --> 00:00:53.190
+Here's take one.
+Three scenes, one cut, one fade.
 
-00:01:33.867 --> 00:01:40.517
-Now click two thirds of the way across the waveform.
-Check for eight seconds, then choose Quiet Orbit.
+00:00:53.240 --> 00:00:56.080
+Click Preview edit.
 
-00:01:40.867 --> 00:01:46.417
-Press Fade here. The blend starts at eight
-seconds and lasts four seconds in this project.
+00:00:56.130 --> 00:01:00.190
+Look at the center of the screen
+as we approach four seconds.
 
-00:01:46.767 --> 00:01:53.550
-Open Scene cues to adjust an existing transition. You
-can return here whenever you want to change the timing.
+00:01:00.240 --> 00:01:05.730
+There. The tree replaces the spiral
+in a single frame.
 
-00:01:53.900 --> 00:02:00.783
-Look at the second cue. Its fade is measured in
-seconds. Zero gives an instant cut. We'll keep four.
+00:01:05.780 --> 00:01:07.180
+That's a cut.
 
-00:02:01.133 --> 00:02:07.550
-Collapse Scene cues, move the playhead back to zero
-and press Play. Watch for the cut and then the fade.
+00:01:07.230 --> 00:01:10.980
+At eight seconds, the two pictures
+overlap for a second.
 
-00:02:07.700 --> 00:02:11.700
-[Music plays over Mandelbrot]
+00:01:11.030 --> 00:01:13.950
+That's a fade. Listen again.
 
-00:02:11.700 --> 00:02:15.700
-[Steady beat continues through the cut to Glass Orchard]
+00:01:14.000 --> 00:01:17.900
+[Pulse plays. Listen for the beat.]
 
-00:02:15.700 --> 00:02:19.700
-[Music continues as Quiet Orbit fades in]
+00:01:17.950 --> 00:01:21.950
+[The music continues through the cut.]
 
-00:02:19.900 --> 00:02:25.950
-In and Out set the part you'll play and export.
-Click Entire to include the full twelve seconds.
+00:01:22.000 --> 00:01:25.700
+[The same beat continues
+through the fade.]
 
-00:02:26.300 --> 00:02:34.517
-Choose Save with audio. Open project brings that file back with
-the music attached. Save JSON alone leaves the recording out.
+00:01:26.230 --> 00:01:27.730
+Pick scene three.
 
-00:02:34.867 --> 00:02:40.917
-Click Export to open the movie settings. This
-creates a video you can watch outside the editor.
+00:01:27.780 --> 00:01:31.360
+The time below the menu marks
+the start of the fade.
 
-00:02:41.267 --> 00:02:48.683
-Choose MP4. I'm using 720p for this short
-example. You can choose a larger size for your own movie.
+00:01:31.410 --> 00:01:34.150
+The playhead lands just after it.
 
-00:02:49.033 --> 00:02:54.950
-Turn off Test first ten seconds. Otherwise,
-the end of this example will be missing.
+00:01:34.200 --> 00:01:36.710
+Want different shapes on the same beats?
 
-00:02:55.300 --> 00:03:00.150
-Make sure Include soundtrack is checked.
-This puts the music in your movie.
+00:01:36.760 --> 00:01:38.170
+Choose New take.
 
-00:03:00.500 --> 00:03:07.050
-Click Render clip once. Leave the tab open while
-Studio draws the frames and checks the finished file.
+00:01:38.220 --> 00:01:43.150
+Compare the colors, then choose
+Undo take to get the first version back.
 
-00:03:07.400 --> 00:03:14.050
-Click Download verified clip. Here's our finished
-movie. Listen for the steady beat as the scenes change.
+00:01:43.200 --> 00:01:48.780
+If you've already made cuts,
+use Compose to add motion and keep them.
 
-00:03:14.200 --> 00:03:26.200
-[Pulse plays through the finished movie]
+00:01:48.830 --> 00:01:52.090
+A new take replaces your scene list.
+
+00:01:52.140 --> 00:01:55.610
+Click an empty spot
+just before six seconds.
+
+00:01:55.660 --> 00:01:59.540
+Choose Nearest beat,
+then Glass Orchard, and click Cut here.
+
+00:01:59.590 --> 00:02:01.150
+Undo that test cut.
+
+00:02:01.200 --> 00:02:05.350
+In Scene cues, set Fade to zero
+for an instant cut.
+
+00:02:05.400 --> 00:02:08.150
+Now put it back at one second.
+
+00:02:08.200 --> 00:02:10.400
+Now, back to scene two.
+
+00:02:10.450 --> 00:02:16.050
+Under the menu, check for a cut
+at four seconds, on beat nine.
+
+00:02:16.180 --> 00:02:19.050
+Open Atlas at the top of the screen.
+
+00:02:19.100 --> 00:02:24.150
+You can also find it beside Renderer,
+in the Inspector.
+
+00:02:24.200 --> 00:02:25.750
+Search for “braid.”
+
+00:02:25.800 --> 00:02:28.000
+Select Torus braid
+and click Play preview.
+
+00:02:28.050 --> 00:02:33.150
+This example is silent.
+Your edit hasn't changed.
+
+00:02:33.200 --> 00:02:34.970
+Choose In my scene.
+
+00:02:35.020 --> 00:02:38.220
+This still uses your colors, your camera,
+
+00:02:38.270 --> 00:02:41.130
+and the music response at this frame.
+
+00:02:41.180 --> 00:02:43.300
+Check that you're editing cue two.
+
+00:02:43.350 --> 00:02:45.450
+Click Use Torus braid.
+
+00:02:45.500 --> 00:02:49.130
+The shape changes,
+but the cut stays on beat nine.
+
+00:02:49.180 --> 00:02:52.410
+Try the undo arrow, then redo.
+
+00:02:52.460 --> 00:02:54.430
+Preview the change in motion.
+
+00:02:54.480 --> 00:02:57.130
+The other two scenes are untouched.
+
+00:02:57.180 --> 00:02:59.890
+I'll save this version with audio.
+
+00:02:59.940 --> 00:03:05.180
+That gives us one editable project file,
+including the recording.
+
+00:03:05.230 --> 00:03:06.710
+Here's a quick detour.
+
+00:03:06.760 --> 00:03:09.270
+Among the twenty types in Atlas,
+
+00:03:09.320 --> 00:03:13.140
+five have a total of
+twenty-four starting patterns.
+
+00:03:13.190 --> 00:03:16.100
+Look for the overlapping petals
+of Tideglass,
+
+00:03:16.150 --> 00:03:18.290
+the nested circles of the gasket,
+
+00:03:18.340 --> 00:03:21.140
+and the branching squares of the tree.
+
+00:03:21.190 --> 00:03:24.090
+Alongside the braid,
+there's the L-system.
+
+00:03:24.140 --> 00:03:25.570
+Choose it in Renderer.
+
+00:03:25.620 --> 00:03:29.130
+Select Fern,
+then check Grow once per scene.
+
+00:03:29.180 --> 00:03:30.430
+Open the rules.
+
+00:03:30.480 --> 00:03:34.350
+The preview shows how
+a small change branches out.
+
+00:03:34.400 --> 00:03:37.080
+You can leave without applying it.
+
+00:03:37.130 --> 00:03:39.190
+Raise Growth amount to start smaller.
+
+00:03:39.240 --> 00:03:40.970
+Keep Motion above zero.
+
+00:03:41.020 --> 00:03:45.130
+For a gentler edit,
+try Low motion before making a take.
+
+00:03:45.180 --> 00:03:48.410
+Choose Open project
+and pick the file we just saved.
+
+00:03:48.460 --> 00:03:53.130
+If you saved only the settings,
+relink the original recording.
+
+00:03:53.180 --> 00:03:54.850
+Jump to scene three.
+
+00:03:54.900 --> 00:03:59.030
+In the Inspector, raise Mirror sweep
+for a wider turn,
+
+00:03:59.080 --> 00:04:02.170
+or lower it for a softer response.
+
+00:04:02.220 --> 00:04:05.150
+Watch the folds travel smoothly
+as the beat changes.
+
+00:04:05.200 --> 00:04:06.620
+Motion sets the pace.
+
+00:04:06.670 --> 00:04:10.140
+Response controls how strongly
+the music shapes the picture.
+
+00:04:10.190 --> 00:04:13.510
+Save with audio again.
+Give the file a new name.
+
+00:04:13.560 --> 00:04:18.150
+If Studio is restoring your audio,
+let it finish before you export.
+
+00:04:18.200 --> 00:04:21.670
+Open Export.
+Pick 1080p and MP4.
+
+00:04:21.720 --> 00:04:26.150
+For a short test, use Test first
+10 seconds, then Render clip.
+
+00:04:26.200 --> 00:04:30.740
+For the whole song with sound,
+choose Render video above the picture.
+
+00:04:30.790 --> 00:04:34.140
+Keep this tab open
+while Studio checks the movie.
+
+00:04:34.190 --> 00:04:37.470
+Click Download verified clip
+and play your copy.
+
+00:04:37.520 --> 00:04:42.150
+If a long render stops, follow
+the retry instructions in Export.
+
+00:04:42.200 --> 00:04:43.670
+Running low on space?
+
+00:04:43.720 --> 00:04:46.480
+In Export, choose Purge render cache.
+
+00:04:46.530 --> 00:04:50.160
+Review the file counts and sizes
+before deleting anything.
+
+00:04:50.210 --> 00:04:53.410
+Leave the current preview unchecked
+to keep it.
+
+00:04:53.460 --> 00:04:54.960
+I'll choose Cancel.
+
+00:04:55.010 --> 00:04:59.570
+Now watch the finished video,
+and listen across both changes.
+
+00:05:00.000 --> 00:05:03.950
+[Pulse plays. A steady electronic beat.]
+
+00:05:04.000 --> 00:05:07.950
+[The beat continues into Torus braid.]
+
+00:05:08.000 --> 00:05:11.950
+[Music continues through the fade
+and ends with the picture.]
