@@ -1,4 +1,4 @@
-FrickFractal 1.1.1 — third-party notices
+FrickFractal 1.2.0 — third-party notices
 
 mediabunny 1.66.7 (MPL-2.0)
 https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.7.tgz
