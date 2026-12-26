@@ -15,6 +15,9 @@ in https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.7.tgz
 The browser orbit module was compiled with Zig. See docs/zig-LICENSE.txt in
 the source distribution. Optional stem separation tools and model weights
 are obtained separately. The tour and tutorial use original Pulse music,
-Studio images and projects. The Auto Magic and Atlas tutorial uses narration
-generated with OpenAI audio tools. The classic manual-edit tutorial uses
-Kokoro-82M (af_heart). No speech model is bundled.
+Studio images and projects. FrickFractal rendered the Lightforms frames
+used in the tour and the Pulse films in the practice kit. The Particles &
+Flame narration and the original Lightforms score were generated with
+OpenAI Sound. The earlier Auto Magic and Atlas lesson uses narration made
+with OpenAI audio tools. The classic manual-edit tutorial uses Kokoro-82M
+(af_heart). No speech model is bundled.
