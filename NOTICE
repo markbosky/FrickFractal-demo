@@ -17,8 +17,8 @@ the source distribution. Optional stem separation tools and model weights
 are obtained separately. The tour and tutorial use original Pulse music,
 Studio images and projects. FrickFractal rendered the tour examples,
 Lightforms frames, particle studies and Pulse films in the practice kit.
-The Particles only and Particles & Flame lessons use narration generated
-with OpenAI Sound, which also made the original Lightforms score.
+Five scenes with Pulse, Particles only and Particles & Flame use narration
+generated with OpenAI Sound, which also made the original Lightforms score.
 The earlier Auto Magic and Atlas lesson uses narration made
 with OpenAI audio tools. The classic manual-edit tutorial uses Kokoro-82M
 (af_heart). No speech model is bundled.
