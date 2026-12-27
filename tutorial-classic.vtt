@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:06.017
+We'll build a twelve-second movie in FrickFractal.
+One song runs through three different scenes.
+
+00:00:06.367 --> 00:00:12.650
+In a narrow window, click Inspector. In a wider
+window, the same controls sit on the right.
+
+00:00:13.000 --> 00:00:18.150
+Open Renderer. This is the fractal
+type. Flame is the starting point here.
+
+00:00:18.500 --> 00:00:25.317
+Choose Mandelbrot. See the new shape? The palette
+below changes its colors. I'll keep Amber Ice.
+
+00:00:25.667 --> 00:00:32.950
+Close the inspector. If you'd prefer a ready-made look,
+Presets opens a gallery. We'll keep our Mandelbrot.
+
+00:00:33.300 --> 00:00:39.717
+Click Import audio and choose a WAV or MP3. You
+can follow along with the included Pulse file.
+
+00:00:40.067 --> 00:00:47.050
+Scroll below the preview. The waveform shows your song
+from left to right. The white line marks the current time.
+
+00:00:47.400 --> 00:00:54.483
+Click Compose. It maps musical changes to visual
+movement. It leaves the timing of scene changes up to you.
+
+00:00:54.833 --> 00:01:02.217
+Motion mix controls the strength of that movement. Leave
+it at one hundred percent. We can skip stem separation.
+
+00:01:02.567 --> 00:01:08.117
+Click about a third of the way across Pulse.
+Watch the playhead time below the waveform.
+
+00:01:08.467 --> 00:01:14.983
+Click Nearest beat. Here the playhead moves to four
+seconds. You can skip this button for free timing.
+
+00:01:15.333 --> 00:01:21.017
+Under Next scene, choose Glass Orchard. This
+picks the look that will start at the playhead.
+
+00:01:21.367 --> 00:01:27.450
+Press Cut here. The picture switches instantly
+at four seconds. The music runs straight through.
+
+00:01:27.800 --> 00:01:33.517
+A cue marks a scene change. The buttons dim at
+this spot because there's already a cue here.
+
+00:01:33.867 --> 00:01:40.517
+Now click two thirds of the way across the waveform.
+Check for eight seconds, then choose Quiet Orbit.
+
+00:01:40.867 --> 00:01:46.417
+Press Fade here. The blend starts at eight
+seconds and lasts four seconds in this project.
+
+00:01:46.767 --> 00:01:53.550
+Open Scene cues to adjust an existing transition. You
+can return here whenever you want to change the timing.
+
+00:01:53.900 --> 00:02:00.783
+Look at the second cue. Its fade is measured in
+seconds. Zero gives an instant cut. We'll keep four.
+
+00:02:01.133 --> 00:02:07.550
+Collapse Scene cues, move the playhead back to zero
+and press Play. Watch for the cut and then the fade.
+
+00:02:07.700 --> 00:02:11.700
+[Music plays over Mandelbrot]
+
+00:02:11.700 --> 00:02:15.700
+[Steady beat continues through the cut to Glass Orchard]
+
+00:02:15.700 --> 00:02:19.700
+[Music continues as Quiet Orbit fades in]
+
+00:02:19.900 --> 00:02:25.950
+In and Out set the part you'll play and export.
+Click Entire to include the full twelve seconds.
+
+00:02:26.300 --> 00:02:34.517
+Choose Save with audio. Open project brings that file back with
+the music attached. Save JSON alone leaves the recording out.
+
+00:02:34.867 --> 00:02:40.917
+Click Export to open the movie settings. This
+creates a video you can watch outside the editor.
+
+00:02:41.267 --> 00:02:48.683
+Choose MP4. I'm using 720p for this short
+example. You can choose a larger size for your own movie.
+
+00:02:49.033 --> 00:02:54.950
+Turn off Test first ten seconds. Otherwise,
+the end of this example will be missing.
+
+00:02:55.300 --> 00:03:00.150
+Make sure Include soundtrack is checked.
+This puts the music in your movie.
+
+00:03:00.500 --> 00:03:07.050
+Click Render clip once. Leave the tab open while
+Studio draws the frames and checks the finished file.
+
+00:03:07.400 --> 00:03:14.050
+Click Download verified clip. Here's our finished
+movie. Listen for the steady beat as the scenes change.
+
+00:03:14.200 --> 00:03:26.200
+[Pulse plays through the finished movie]
