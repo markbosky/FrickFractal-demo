@@ -1,1 +1,0 @@
-import{a as e,n as t,p as n}from"./engine-CeklD0Wg.js";async function r({index:r,frame:i,scene:a},o=128){let s=o*9/16;try{return{index:r,pixels:a.bulb?(await n(a,o,s,`Draft`)).image:a.escape?(await e(a,o,s)).image:t(o,s,i,a,256)}}catch{return{index:r}}}export{r as thumbnail};
